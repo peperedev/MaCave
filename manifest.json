@@ -1,0 +1,24 @@
+{
+  "name": "Ma Cave - Gestion de Cave à Vin",
+  "short_name": "Ma Cave",
+  "description": "Application de gestion de cave à vin inspirée de Viniou : inventaire, casiers, fenêtre de consommation, estimation de prix et scan d'étiquettes.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#faf8f5",
+  "theme_color": "#6b1d2b",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
