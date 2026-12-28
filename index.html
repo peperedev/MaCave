@@ -210,22 +210,17 @@
   </div>
 
   <!-- Modal Scan -->
-  <div id="scan-modal" class="fixed inset-0 bg-black/50 z-50 hidden items-center justify-center p-4">
-    <div class="bg-white rounded-2xl max-w-md w-full p-5 space-y-4 shadow-xl">
-      <div class="flex items-center justify-between">
-        <h2 class="font-bold text-lg">Scanner une étiquette</h2>
-        <button onclick="closeScanModal()" class="text-stone-400 hover:text-stone-700 text-xl leading-none">&times;</button>
-      </div>
-      <p class="text-xs text-stone-500">Prenez en photo ou importez une étiquette de vin. Si une clé Gemini est configurée dans « Paramètres IA », la fiche sera pré-remplie automatiquement.</p>
-      <input type="file" id="scan-file-input" accept="image/*" capture="environment" onchange="handleScanFile(event)" class="w-full text-sm file:mr-3 file:py-2 file:px-4 file:rounded-lg file:border-0 file:bg-burgundy/10 file:text-burgundy file:font-semibold" />
-      <img id="scan-preview" class="hidden w-full max-h-56 object-contain rounded-xl border border-stone-200" />
-      <div id="scan-status" class="text-xs text-stone-600 hidden"></div>
-      <div class="flex justify-end gap-2">
-        <button onclick="closeScanModal()" class="px-4 py-2 rounded-lg border border-stone-300 text-sm">Fermer</button>
-        <button id="btn-analyze" onclick="analyzeLabel()" class="hidden px-4 py-2 rounded-lg bg-burgundy text-white text-sm font-semibold">Analyser l'étiquette</button>
-      </div>
-    </div>
-  </div>
+  <div class="grid grid-cols-2 gap-2">
+  <label class="cursor-pointer text-center bg-burgundy/10 hover:bg-burgundy/20 text-burgundy font-semibold text-xs py-2.5 px-3 rounded-lg">
+    📷 Appareil photo
+    <input type="file" accept="image/*" capture="environment" onchange="handleScanFile(event)" class="hidden" />
+  </label>
+  <label class="cursor-pointer text-center bg-stone-100 hover:bg-stone-200 text-stone-800 font-semibold text-xs py-2.5 px-3 rounded-lg">
+    🖼️ Galerie / Fichiers
+    <input type="file" accept="image/*" onchange="handleScanFile(event)" class="hidden" />
+  </label>
+</div>
+
 
   <script>
     const STORAGE_KEY = 'ma_cave_v2';
