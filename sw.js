@@ -1,4 +1,4 @@
-const CACHE_NAME = 'ma-cave-v1';
+const CACHE_NAME = 'ma-cave-v2';
 const ASSETS = [
   './',
   './index.html',
