@@ -211,14 +211,14 @@
 
   <!-- Modal Scan -->
 <div class="grid grid-cols-2 gap-2">
-  <label class="cursor-pointer text-center bg-burgundy/10 hover:bg-burgundy/20 text-burgundy font-semibold text-xs py-2.5 px-3 rounded-lg">
+  <input id="scan-camera-input" type="file" accept="image/jpeg,image/png,image/webp" capture="environment" onchange="handleScanFile(event)" class="sr-only" />
+  <input id="scan-gallery-input" type="file" accept="image/jpeg,image/png,image/webp" onchange="handleScanFile(event)" class="sr-only" />
+  <button type="button" onclick="document.getElementById('scan-camera-input').click()" class="text-center bg-burgundy/10 hover:bg-burgundy/20 text-burgundy font-semibold text-xs py-2.5 px-3 rounded-lg">
     📷 Appareil photo
-    <input type="file" accept="image/*" capture="environment" onchange="handleScanFile(event)" class="hidden" />
-  </label>
-  <label class="cursor-pointer text-center bg-stone-100 hover:bg-stone-200 text-stone-800 font-semibold text-xs py-2.5 px-3 rounded-lg">
+  </button>
+  <button type="button" onclick="document.getElementById('scan-gallery-input').click()" class="text-center bg-stone-100 hover:bg-stone-200 text-stone-800 font-semibold text-xs py-2.5 px-3 rounded-lg">
     🖼️ Galerie / Fichiers
-    <input type="file" accept="image/*" onchange="handleScanFile(event)" class="hidden" />
-  </label>
+  </button>
 </div>
 
 
